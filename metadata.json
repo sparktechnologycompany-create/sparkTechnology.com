@@ -1,0 +1,8 @@
+{
+  "name": "Spark — Spark Technologies & Spark Games",
+  "description": "Official company website for Spark Technologies and Spark Games. Crafting intuitive apps like Luumo music player and unforgettable 3D mobile worlds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

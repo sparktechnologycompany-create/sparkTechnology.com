@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy Hub — Spark Technologies & Spark Games</title>
+  <meta name="description" content="Centralized privacy policies for Spark Technologies and Spark Games applications, including Luumo Music Player, Nightmare 3D, and upcoming mobile titles." />
+  
+  <!-- OpenGraph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sparktechnologycompany-create.github.io/privacy.html" />
+  <meta property="og:title" content="Privacy Policy Hub — Spark Technologies" />
+  <meta property="og:description" content="Official Google Play Console-compliant privacy policies for Luumo and Spark Games projects." />
+  <meta property="og:site_name" content="Spark" />
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Privacy Policy Hub — Spark Technologies" />
+  <meta name="twitter:description" content="Official Google Play Console-compliant privacy policies for Spark applications." />
+  
+  <style>
+    /* CSS Reset & Variables (Synced with index.html) */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --font-stack: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace;
+      
+      /* Dark Theme */
+      --bg-canvas: #000000;
+      --bg-surface: #121214;
+      --bg-surface-elevated: #1a1a1e;
+      --bg-surface-subtle: #161619;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --text-primary: #f5f5f7;
+      --text-secondary: #a1a1a6;
+      --text-tertiary: #6e6e73;
+      --accent: #2997ff;
+      --accent-hover: #47a4ff;
+      --accent-soft: rgba(41, 151, 255, 0.12);
+      --nav-bg: rgba(0, 0, 0, 0.78);
+      --card-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+      --sidebar-active-bg: rgba(41, 151, 255, 0.1);
+    }
+
+    [data-theme="light"] {
+      --bg-canvas: #fbfbfd;
+      --bg-surface: #ffffff;
+      --bg-surface-elevated: #f5f5f7;
+      --bg-surface-subtle: #f0f0f4;
+      --border-subtle: rgba(0, 0, 0, 0.08);
+      --border-strong: rgba(0, 0, 0, 0.16);
+      --text-primary: #1d1d1f;
+      --text-secondary: #6e6e73;
+      --text-tertiary: #86868b;
+      --accent: #0071e3;
+      --accent-hover: #0077ed;
+      --accent-soft: rgba(0, 113, 227, 0.08);
+      --nav-bg: rgba(251, 251, 253, 0.82);
+      --card-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+      --sidebar-active-bg: rgba(0, 113, 227, 0.08);
+    }
+
+    html {
+      font-family: var(--font-stack);
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+      line-height: 1.5;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Glass Navigation Bar */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: var(--nav-bg);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 1px solid var(--border-subtle);
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 52px;
+      gap: 32px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-primary);
+      font-weight: 600;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 24px;
+      height: 24px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      transition: color 0.18s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--text-primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .theme-toggle-btn {
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      border-radius: 50%;
+      width: 32px;
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--text-secondary);
+      transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .theme-toggle-btn:hover {
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+      background-color: var(--bg-surface-elevated);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: transparent;
+      border: none;
+      color: var(--text-primary);
+      cursor: pointer;
+      padding: 6px;
+      border-radius: 6px;
+    }
+
+    .mobile-nav-drawer {
+      display: none;
+      position: fixed;
+      top: 53px;
+      left: 0;
+      right: 0;
+      background: var(--bg-canvas);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 20px 24px 30px;
+      z-index: 999;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .mobile-nav-drawer.open {
+      display: flex;
+    }
+
+    .mobile-nav-drawer a {
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 1.125rem;
+      font-weight: 500;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    /* Page Header */
+    .page-hero {
+      padding: 64px 0 48px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-eyebrow {
+      font-size: 0.8125rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .page-title {
+      font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+
+    .page-lead {
+      font-size: 1.125rem;
+      color: var(--text-secondary);
+      max-width: 720px;
+      line-height: 1.5;
+    }
+
+    /* Hub Layout: Sidebar + Main Content */
+    .hub-layout {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 48px;
+      padding: 48px 0 96px;
+      align-items: start;
+    }
+
+    /* Sticky Sidebar Navigation */
+    .hub-sidebar {
+      position: sticky;
+      top: 72px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 20px 16px;
+    }
+
+    .sidebar-heading {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 600;
+      color: var(--text-tertiary);
+      padding: 0 10px 12px;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 12px;
+    }
+
+    .sidebar-nav-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .sidebar-nav-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .sidebar-nav-list a:hover {
+      color: var(--text-primary);
+      background-color: var(--bg-surface-elevated);
+    }
+
+    .sidebar-nav-list a.active {
+      color: var(--accent);
+      background-color: var(--sidebar-active-bg);
+      font-weight: 600;
+    }
+
+    .sidebar-tag {
+      font-size: 0.6875rem;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: var(--border-subtle);
+      color: var(--text-tertiary);
+    }
+
+    /* Policy Content Area */
+    .policy-content {
+      min-width: 0;
+    }
+
+    .policy-section-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 20px;
+      padding: 40px;
+      margin-bottom: 48px;
+      scroll-margin-top: 80px;
+    }
+
+    .policy-header {
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .policy-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .policy-app-title {
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+
+    .package-identifier {
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .policy-meta-row {
+      display: flex;
+      gap: 16px;
+      font-size: 0.8125rem;
+      color: var(--text-tertiary);
+      margin-top: 6px;
+      flex-wrap: wrap;
+    }
+
+    /* Typography inside Privacy Policies */
+    .policy-body {
+      color: var(--text-secondary);
+      font-size: 0.9375rem;
+      line-height: 1.68;
+    }
+
+    .policy-body h3 {
+      color: var(--text-primary);
+      font-size: 1.1875rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      margin: 32px 0 12px;
+    }
+
+    .policy-body h3:first-of-type {
+      margin-top: 0;
+    }
+
+    .policy-body p {
+      margin-bottom: 16px;
+    }
+
+    .policy-body ul, .policy-body ol {
+      margin: 12px 0 18px 24px;
+    }
+
+    .policy-body li {
+      margin-bottom: 8px;
+    }
+
+    .policy-body strong {
+      color: var(--text-primary);
+    }
+
+    .policy-body a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .policy-body code {
+      font-family: var(--font-mono);
+      font-size: 0.85em;
+      background: var(--bg-surface-elevated);
+      padding: 2px 5px;
+      border-radius: 4px;
+      color: var(--text-primary);
+    }
+
+    .notice-box {
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin: 20px 0;
+      font-size: 0.875rem;
+    }
+
+    /* Template / Placeholder Cards */
+    .template-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #f59e0b;
+      font-size: 0.8125rem;
+      font-weight: 600;
+    }
+
+    /* Minimalist Apple Footer (Synced with index.html) */
+    .site-footer {
+      background: var(--bg-canvas);
+      border-top: 1px solid var(--border-subtle);
+      padding: 64px 0 40px;
+      font-size: 0.8125rem;
+      color: var(--text-tertiary);
+      margin-top: auto;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.2fr;
+      gap: 40px;
+      margin-bottom: 48px;
+    }
+
+    .footer-col-title {
+      color: var(--text-primary);
+      font-weight: 600;
+      font-size: 0.875rem;
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--text-primary);
+    }
+
+    .footer-bottom {
+      padding-top: 28px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* Responsive */
+    @media (max-width: 880px) {
+      .hub-layout {
+        grid-template-columns: 1fr;
+      }
+      .hub-sidebar {
+        position: relative;
+        top: 0;
+        margin-bottom: 24px;
+      }
+      .policy-section-card {
+        padding: 24px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: flex;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Glassmorphism Navigation Bar -->
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-inner">
+        <!-- Brand Wordmark -->
+        <a href="index.html" class="brand-logo" aria-label="Spark Homepage">
+          <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+          <span>Spark</span>
+        </a>
+
+        <!-- Main Navigation Links -->
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="index.html">Home</a>
+          <a href="index.html#apps">Apps</a>
+          <a href="index.html#games">Spark Games</a>
+          <a href="index.html#about">About</a>
+          <a href="privacy.html" class="active">Privacy Policies</a>
+        </nav>
+
+        <!-- Theme Toggle & Mobile Menu -->
+        <div class="nav-actions">
+          <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Light and Dark Mode" title="Toggle Theme">
+            <svg id="moonIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <svg id="sunIcon" style="display: none;" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </button>
+
+          <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Open navigation menu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobileDrawer" class="mobile-nav-drawer" aria-label="Mobile Navigation Menu">
+    <a href="index.html">Home</a>
+    <a href="index.html#apps">Apps</a>
+    <a href="index.html#games">Spark Games</a>
+    <a href="index.html#about">About</a>
+    <a href="privacy.html">Privacy Policies</a>
+    <a href="#luumo">Luumo Music Player Policy</a>
+    <a href="#nightmare">Nightmare Game Policy</a>
+    <a href="app-ads.txt" target="_blank">app-ads.txt</a>
+  </div>
+
+  <main>
+    <!-- Page Hero Banner -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="hero-eyebrow">Spark Legal & Privacy Hub</div>
+        <h1 class="page-title">Privacy Policies & Data Disclosures</h1>
+        <p class="page-lead">
+          This centralized directory provides official, Google Play Console-compliant privacy policies for applications and games developed by Spark Technologies and Spark Games.
+        </p>
+      </div>
+    </section>
+
+    <!-- Hub Layout -->
+    <section class="container">
+      <div class="hub-layout">
+        <!-- Quick Nav Sticky Sidebar -->
+        <aside class="hub-sidebar">
+          <div class="sidebar-heading">Applications & Games</div>
+          <ul class="sidebar-nav-list" id="sidebarNav">
+            <li>
+              <a href="#luumo" class="active">
+                <span>Luumo Music</span>
+                <span class="sidebar-tag">Active</span>
+              </a>
+            </li>
+            <li>
+              <a href="#nightmare">
+                <span>Nightmare (3D)</span>
+                <span class="sidebar-tag">Unity</span>
+              </a>
+            </li>
+            <li>
+              <a href="#dream-city">
+                <span>Dream City</span>
+                <span class="sidebar-tag">Soon</span>
+              </a>
+            </li>
+            <li>
+              <a href="#dream-hunters">
+                <span>Dream Hunters</span>
+                <span class="sidebar-tag">Soon</span>
+              </a>
+            </li>
+            <li>
+              <a href="#ad-monetization">
+                <span>AdMob & Ads.txt</span>
+                <span class="sidebar-tag">Legal</span>
+              </a>
+            </li>
+            <li>
+              <a href="#contact-info">
+                <span>Contact Officer</span>
+                <span class="sidebar-tag">Support</span>
+              </a>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Main Content Column -->
+        <div class="policy-content">
+
+          <!-- 1. Luumo Full Policy -->
+          <article class="policy-section-card" id="luumo">
+            <div class="policy-header">
+              <div class="policy-title-row">
+                <h2 class="policy-app-title">Luumo Music Player Privacy Policy</h2>
+                <span class="package-identifier">com.spark.lumo.music</span>
+              </div>
+              <div class="policy-meta-row">
+                <span>Developer: Spark Technologies</span>
+                <span aria-hidden="true">·</span>
+                <span>Effective Date: December 2026</span>
+                <span aria-hidden="true">·</span>
+                <span>Compliance: Google Play Developer Policy</span>
+              </div>
+            </div>
+
+            <div class="policy-body">
+              <p>
+                Spark Technologies ("we", "our", or "us"), founded by <strong>Sanju Kumar K</strong>, operates the mobile application <strong>Luumo Music Player</strong> (Package: <code>com.spark.lumo.music</code>). We respect the privacy of our users and are committed to protecting it through full transparency regarding the data we access, how it is processed, and your rights.
+              </p>
+
+              <div class="notice-box">
+                <strong>Core Privacy Principle:</strong> Luumo does not require user accounts, passwords, or personal identity profiles. Your local music files remain strictly on your device and are never uploaded, shared, or transferred to any remote servers.
+              </div>
+
+              <h3>1. Offline Audio & Local Storage Permissions</h3>
+              <p>
+                To function as an audio player, Luumo requests access to audio files stored on your Android device (utilizing permissions such as <code>READ_MEDIA_AUDIO</code> on Android 13+ or <code>READ_EXTERNAL_STORAGE</code> on earlier Android versions).
+              </p>
+              <ul>
+                <li><strong>Local Read Access:</strong> Used solely to index, catalog, display metadata (track title, artist, album, duration), and play audio files chosen by the user.</li>
+                <li><strong>Zero File Exfiltration:</strong> Your audio files, voice recordings, and personal storage contents never leave your device. All playback operations are performed locally in memory.</li>
+                <li><strong>Audio Clip Cropping & Looping:</strong> Luumo includes waveform trimming and looping features. Any audio clips, ringtones, or segments cropped by the user are written directly back to your device's designated local storage directory. We never send cropped audio to external servers.</li>
+              </ul>
+
+              <h3>2. Online Music Streaming via Jamendo API</h3>
+              <p>
+                Luumo offers optional online streaming powered by the <strong>Jamendo API</strong> (providing legal, royalty-free Creative Commons music).
+              </p>
+              <ul>
+                <li>When you browse or search online tracks, standard technical HTTP requests are dispatched to the Jamendo public API endpoints.</li>
+                <li>These requests transmit non-personal technical data strictly necessary for networking (e.g., standard IP address, user-agent string, search queries).</li>
+                <li>No personal profile, credit card, or account credentials are exchanged with Jamendo. Please refer to <a href="https://www.jamendo.com/legal/privacy" target="_blank" rel="noopener noreferrer">Jamendo's Privacy Policy</a> for their server-side handling terms.</li>
+              </ul>
+
+              <h3>3. Third-Party Advertising (Google AdMob)</h3>
+              <p>
+                To support free development and continuous updates of Luumo, the application integrates <strong>Google AdMob</strong> to display Banner and Native advertisements.
+              </p>
+              <p>
+                Google AdMob may collect and process pseudonymous identifiers and device telemetry to serve advertisements in compliance with the Google Play Developer Program Policy. This data may include:
+              </p>
+              <ul>
+                <li><strong>Google Advertising ID (AAID):</strong> A user-resettable unique identifier for advertising.</li>
+                <li><strong>Device Information:</strong> Device model, manufacturer, operating system version, carrier, and screen resolution.</li>
+                <li><strong>Diagnostic & Performance Data:</strong> Ad load times, click events, crash logs, and network connection type.</li>
+                <li><strong>General Location Data:</strong> Coarse IP-based geolocation (country/city level) to serve regionally relevant advertisements.</li>
+              </ul>
+              <p>
+                Google uses this information in accordance with its privacy standards. To understand how Google manages ad data, visit <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.
+              </p>
+
+              <h3>4. Opting Out of Personalized Advertising</h3>
+              <p>
+                You have full control over advertising identifiers on your Android smartphone:
+              </p>
+              <ul>
+                <li>Open your device <strong>Settings</strong> &rarr; <strong>Google</strong> &rarr; <strong>Ads</strong> (or <strong>Privacy</strong> &rarr; <strong>Ads</strong>).</li>
+                <li>Tap <strong>Reset advertising ID</strong> or <strong>Delete advertising ID</strong> to prevent cross-app profiling.</li>
+                <li>You may also toggle "Opt out of Ads Personalization". When opted out, you will still see ads, but they will be contextual rather than behavioral.</li>
+              </ul>
+
+              <h3>5. Data Retention & Deletion</h3>
+              <p>
+                Because Spark Technologies does not operate user accounts or cloud databases storing your personal identity, we retain zero personal profile data. If you uninstall Luumo, all local app preferences (theme selection, equalizer presets, queue cache) are automatically cleared by the Android operating system.
+              </p>
+
+              <h3>6. Children's Privacy</h3>
+              <p>
+                Luumo is not directed to children under the age of 13 (or under the applicable age of digital consent in your jurisdiction). We do not knowingly collect personally identifiable information from children. If you are a parent or guardian and believe that your child has provided personal information, please contact us immediately, and we will take steps to ensure compliance.
+              </p>
+
+              <h3>7. Changes to this Policy</h3>
+              <p>
+                We may revise this Privacy Policy periodically to reflect app updates, new regulatory requirements, or Google Play policy updates. The "Effective Date" at the top will indicate when the latest version was published. We encourage users to check this page periodically.
+              </p>
+
+              <h3>8. Developer & Contact Information</h3>
+              <p>
+                If you have questions, inquiries, or privacy concerns regarding Luumo Music Player, please contact:
+              </p>
+              <div class="notice-box">
+                <strong>Founder & CEO:</strong> Sanju Kumar K<br />
+                <strong>Entity:</strong> Spark Technologies<br />
+                <strong>Website:</strong> <a href="https://sparktechnologycompany-create.github.io">https://sparktechnologycompany-create.github.io</a><br />
+                <strong>Developer Support:</strong> Spark Technologies Developer Relations
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Nightmare Game Policy (Unity 3D) -->
+          <article class="policy-section-card" id="nightmare">
+            <div class="policy-header">
+              <div class="policy-title-row">
+                <h2 class="policy-app-title">Nightmare — 3D Mobile Game Policy</h2>
+                <span class="package-identifier">Spark Games / Unity Engine</span>
+              </div>
+              <div class="policy-meta-row">
+                <span class="template-badge">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                  <span>Upcoming Release Framework</span>
+                </span>
+                <span aria-hidden="true">·</span>
+                <span>Optimized for 2GB–5GB RAM Android</span>
+              </div>
+            </div>
+
+            <div class="policy-body">
+              <p>
+                <strong>Nightmare</strong> is an offline 3D action boss-combat mobile game developed by <strong>Spark Games</strong> in the Unity engine.
+              </p>
+
+              <h3>1. Offline State & Zero Mandatory Network</h3>
+              <p>
+                Nightmare is engineered as a true offline title. The core gameplay, boss progression, combat physics, and settings function without an internet connection.
+              </p>
+
+              <h3>2. Local Device Storage</h3>
+              <p>
+                Game save files (unlocked weapons, boss completion tokens, graphics preferences) are stored strictly on the local device sandbox (Android internal storage). They are not transmitted to external game servers.
+              </p>
+
+              <h3>3. Analytics & Diagnostics (Optional)</h3>
+              <p>
+                To ensure high performance across 2GB to 5GB RAM Android devices, non-identifying frame rate, hardware tier, and crash diagnostic data may be logged anonymously via Unity diagnostics to patch compatibility bottlenecks.
+              </p>
+
+              <h3>4. Advertising & Monetization Disclosure</h3>
+              <p>
+                If rewarded or interstitial video advertisements are incorporated to unlock non-essential cosmetic items, they will be served via Google AdMob in full adherence to the Google Play Families and Advertising policies.
+              </p>
+            </div>
+          </article>
+
+          <!-- 3. Dream City Policy -->
+          <article class="policy-section-card" id="dream-city">
+            <div class="policy-header">
+              <div class="policy-title-row">
+                <h2 class="policy-app-title">Dream City Policy Framework</h2>
+                <span class="package-identifier">Spark Games · In Development</span>
+              </div>
+              <div class="policy-meta-row">
+                <span class="template-badge">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                  <span>Pre-Launch Disclosure Template</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="policy-body">
+              <p>
+                <strong>Dream City</strong> is an upcoming stylized urban mobile exploration adventure developed by Spark Games.
+              </p>
+              <p>
+                When Dream City launches on the Google Play Store, this policy section will be updated with:
+              </p>
+              <ul>
+                <li>Google Play Games Services cloud-save integration specifications (if enabled).</li>
+                <li>In-game purchase protection and transaction processing through Google Play Billing.</li>
+                <li>Device performance telemetry tailored for smooth rendering across Android chipsets.</li>
+              </ul>
+              <p>
+                This template ensures compliance with Google Play Store pre-registration and store listing review guidelines.
+              </p>
+            </div>
+          </article>
+
+          <!-- 4. Dream Hunters Policy -->
+          <article class="policy-section-card" id="dream-hunters">
+            <div class="policy-header">
+              <div class="policy-title-row">
+                <h2 class="policy-app-title">Dream Hunters Policy Framework</h2>
+                <span class="package-identifier">Spark Games · In Development</span>
+              </div>
+              <div class="policy-meta-row">
+                <span class="template-badge">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                  <span>Pre-Launch Disclosure Template</span>
+                </span>
+              </div>
+            </div>
+
+            <div class="policy-body">
+              <p>
+                <strong>Dream Hunters</strong> is an upcoming tactical action mobile title by Spark Games.
+              </p>
+              <p>
+                Prior to commercial release, this section will detail:
+              </p>
+              <ul>
+                <li>Leaderboard and matchmaking telemetry (if competitive features are active).</li>
+                <li>Local profile encryption and inventory safety.</li>
+                <li>AdMob SDK integration and privacy choices for players worldwide.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 5. AdMob Authorized Digital Sellers (app-ads.txt) Reference -->
+          <article class="policy-section-card" id="ad-monetization">
+            <div class="policy-header">
+              <div class="policy-title-row">
+                <h2 class="policy-app-title">Authorized Digital Sellers (app-ads.txt)</h2>
+                <span class="package-identifier">IAB Tech Lab Compliance</span>
+              </div>
+              <div class="policy-meta-row">
+                <span>AdMob Publisher ID: pub-4903103712549889</span>
+              </div>
+            </div>
+
+            <div class="policy-body">
+              <p>
+                In compliance with the Interactive Advertising Bureau (IAB) Tech Lab's Authorized Digital Sellers for Apps initiative, Spark Technologies hosts a public <code>app-ads.txt</code> verification file at our root web domain.
+              </p>
+              <p>
+                This file protects our advertisers and ensures verified publisher legitimacy for Google AdMob across Luumo and Spark Games titles.
+              </p>
+              <div class="notice-box">
+                <strong>Public Verification File:</strong><br />
+                <a href="app-ads.txt" target="_blank" style="font-family: var(--font-mono);">https://sparktechnologycompany-create.github.io/app-ads.txt</a>
+              </div>
+              <p>
+                Record entry:
+              </p>
+              <pre style="background: var(--bg-surface-elevated); padding: 12px 16px; border-radius: 8px; font-family: var(--font-mono); font-size: 0.8125rem; border: 1px solid var(--border-subtle); overflow-x: auto;">google.com, pub-4903103712549889, DIRECT, f08c47fec0942fa0</pre>
+            </div>
+          </article>
+
+          <!-- 6. Developer Contact Card -->
+          <article class="policy-section-card" id="contact-info">
+            <div class="policy-header">
+              <div class="policy-title-row">
+                <h2 class="policy-app-title">Data Protection & Developer Contact</h2>
+                <span class="package-identifier">Spark Technologies</span>
+              </div>
+            </div>
+
+            <div class="policy-body">
+              <p>
+                For any privacy questions, deletion requests, or regulatory clarifications regarding Spark Technologies or Spark Games, you may reach the founder directly:
+              </p>
+              <div class="notice-box">
+                <strong>Founder & CEO:</strong> Sanju Kumar K<br />
+                <strong>Organization:</strong> Spark Technologies & Spark Games<br />
+                <strong>Official Website:</strong> <a href="https://sparktechnologycompany-create.github.io">https://sparktechnologycompany-create.github.io</a><br />
+                <strong>Response Window:</strong> We strive to review and answer privacy inquiries within 48 business hours.
+              </div>
+              <div style="margin-top: 24px;">
+                <a href="index.html" class="link-clean" style="font-size: 0.9375rem;">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                  <span>Return to Spark Homepage</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Apple Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 12px; color: var(--text-primary); font-weight: 600;">
+            <svg class="brand-mark" style="width: 20px; height: 20px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+            <span>Spark</span>
+          </div>
+          <p style="color: var(--text-secondary); line-height: 1.5; max-width: 280px; margin-bottom: 16px;">
+            Spark Technologies & Spark Games. Crafting intuitive mobile utilities and lightweight 3D Android games.
+          </p>
+          <div style="font-size: 0.75rem; color: var(--text-tertiary);">
+            Founder & CEO: Sanju Kumar K
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Applications</div>
+          <ul class="footer-links">
+            <li><a href="index.html#apps">Luumo Music Player</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.spark.lumo.music" target="_blank" rel="noopener noreferrer">Google Play Store</a></li>
+            <li><a href="#luumo">Luumo Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Spark Games</div>
+          <ul class="footer-links">
+            <li><a href="#nightmare">Nightmare (3D Boss Combat)</a></li>
+            <li><a href="#dream-city">Dream City</a></li>
+            <li><a href="#dream-hunters">Dream Hunters</a></li>
+            <li><a href="https://www.youtube.com/@sparkgames" target="_blank" rel="noopener noreferrer">YouTube Channel</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Legal & Security</div>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy Hub</a></li>
+            <li><a href="#luumo">Luumo Policy (Play Console)</a></li>
+            <li><a href="app-ads.txt" target="_blank">AdMob app-ads.txt</a></li>
+            <li><a href="https://sparktechnologycompany-create.github.io">GitHub Pages Root</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          Copyright &copy; 2026 Spark Technologies. All rights reserved.
+        </div>
+        <div style="display: flex; gap: 20px;">
+          <a href="privacy.html" style="color: var(--text-tertiary); text-decoration: none;">Privacy Policies</a>
+          <a href="app-ads.txt" style="color: var(--text-tertiary); text-decoration: none;">app-ads.txt</a>
+          <a href="https://sparktechnologycompany-create.github.io" style="color: var(--text-tertiary); text-decoration: none;">sparktechnologycompany-create.github.io</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Theme Switcher Sync with localStorage
+    const htmlElement = document.documentElement;
+    const themeToggleBtn = document.getElementById('themeToggleBtn');
+    const moonIcon = document.getElementById('moonIcon');
+    const sunIcon = document.getElementById('sunIcon');
+
+    function applyTheme(theme) {
+      htmlElement.setAttribute('data-theme', theme);
+      localStorage.setItem('spark_theme', theme);
+      if (theme === 'light') {
+        moonIcon.style.display = 'none';
+        sunIcon.style.display = 'block';
+      } else {
+        moonIcon.style.display = 'block';
+        sunIcon.style.display = 'none';
+      }
+    }
+
+    const savedTheme = localStorage.getItem('spark_theme') || 
+      (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    applyTheme(savedTheme);
+
+    themeToggleBtn.addEventListener('click', () => {
+      const currentTheme = htmlElement.getAttribute('data-theme') || 'dark';
+      applyTheme(currentTheme === 'dark' ? 'light' : 'dark');
+    });
+
+    // Mobile Navigation Drawer Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileDrawer.classList.toggle('open');
+    });
+
+    mobileDrawer.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.remove('open');
+      });
+    });
+
+    // Sidebar active state highlight on scroll
+    const sections = document.querySelectorAll('.policy-section-card');
+    const navLinks = document.querySelectorAll('#sidebarNav a');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
